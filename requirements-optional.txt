@@ -1,0 +1,12 @@
+# Core features (web UI, CLI, .docx/.pptx/.xlsx extraction, .docx export)
+# require ZERO third-party packages — Python 3.10+ stdlib only.
+
+# Optional: native desktop window (Edge WebView2 on Windows)
+pywebview>=5.0
+
+# Optional: PDF text extraction (falls back to pypdf/pdfplumber/pdftotext if absent)
+# Image-only PDFs automatically use built-in Windows offline OCR when available.
+pymupdf>=1.24
+
+# Optional: Windows ConPTY fallback if `agy -p` returns empty stdout on pipes
+pywinpty>=2.0; sys_platform == "win32"

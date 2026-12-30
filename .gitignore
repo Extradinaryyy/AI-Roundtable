@@ -1,0 +1,12 @@
+# Local settings, session state and logs
+/config.json
+/.web_ui_state.json
+/.webview_profile/
+*.log
+.env
+.env.*
+!.env.example
+
+# Extracted text, discussion transcripts and generated reports
+/.ocr_cache/
+ai_council_runs/
